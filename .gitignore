@@ -1,0 +1,6 @@
+# Data files
+big_data_project/data/*.csv
+big_data_project/*.db
+big_data_project/*.txt
+__pycache__/
+*.pyc
